@@ -1,0 +1,34 @@
+{
+  "name": "whatsapp-web-clone",
+  "version": "1.0.0",
+  "description": "WhatsApp Web clone with real-time messaging and webhook processing",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "chat",
+    "messaging",
+    "webhook",
+    "socket.io",
+    "mongodb"
+  ],
+  "author": "Jeyalakshmi",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^7.8.7",
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
